@@ -1,7 +1,7 @@
 # 👾 H0TD0G
 ## a retro-inspired sci-fi survival game set aboard a drifting deep-space mothership
 
-you play as a lone systems engineer tasked with keeping the ship running during a long-haul mission to Tau Ceti. everything is normal; systems are stable, your robotic companion is helpful, and the ship is quiet.
+you play as a lone systems engineer tasked with keeping the ship running during a long-haul mission to Tau Ceti. everything is normal! systems are stable, your robotic companion is helpful, and the ship is quiet.
 
 ---
 
@@ -18,4 +18,4 @@ you play as a lone systems engineer tasked with keeping the ship running during 
 
 ---
 
-### trust H0TD0G. or don't. :)
+trust H0TD0G. or don't. :)
