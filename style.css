@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap');
+
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: #211e20;
+  overflow: hidden;
+  font-family: 'VT323', monospace;
+}
+
+#game-container {
+  width: 100%;
+  height: 100%;
+}
+
+canvas {
+  display: block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+@keyframes flicker {
+  0% { opacity: 1; }
+  50% { opacity: 0.98; }
+  100% { opacity: 1; }
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(160, 160, 139, 0.05),
+    rgba(160, 160, 139, 0.05) 1px,
+    transparent 2px,
+    transparent 4px
+  );
+  opacity: 0.25;
+}
