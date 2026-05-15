@@ -306,10 +306,6 @@ class IntroScene extends Phaser.Scene {
       '> MISSION : REACH TAU CETI.', /* amaze amaze amaze */
       '> ETA : 11.9 HOURS.',
       '',
-      '> SHIP STATUS : NOMINAL',
-      '> OXYGEN : 100%',
-      '> CREW MORALE : HIGH',
-      '',
       '> YOUR ROBOT COMPANION, H0TD0G,', /* ok so i didn't implement this into the actual game, but there's a reason the robot is called hotdog: "Horrible Otherwordly Thing Designed for Omnicidal Goals" */
       '> WILL ASSIST WITH ALL TASKS.',
       '> HE IS CHEERFUL. HELPFUL.',
